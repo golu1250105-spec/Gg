@@ -1,0 +1,6 @@
+{
+  "name": "SONU CREATOR AI",
+  "description": "AI-powered personal YouTube creator growth assistant with live web trend radar, viral topic discovery, competitor gap analysis, Hindi/Hinglish title and script generation, SEO optimization, thumbnail concepts, content calendar, and verified research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
